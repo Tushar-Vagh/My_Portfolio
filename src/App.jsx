@@ -1,9 +1,7 @@
-import { useCallback, useState } from 'react';
 import { CustomCursor } from './components/CustomCursor';
 import { Footer } from './components/Footer';
 import { GrainOverlay } from './components/GrainOverlay';
 import { MotionProvider } from './components/MotionProvider';
-import { Preloader } from './components/Preloader';
 import { TerminalOverlay } from './components/TerminalOverlay';
 import { About } from './sections/About';
 import { Contact } from './sections/Contact';
@@ -13,12 +11,6 @@ import { Projects } from './sections/Projects';
 import { Skills } from './sections/Skills';
 
 function App() {
-  const [preloaderDone, setPreloaderDone] = useState(false);
-
-  const handlePreloaderComplete = useCallback(() => {
-    setPreloaderDone(true);
-  }, []);
-
   return (
     <MotionProvider>
       <a
@@ -28,13 +20,12 @@ function App() {
         Skip to content
       </a>
 
-      <Preloader onComplete={handlePreloaderComplete} />
       <CustomCursor />
       <GrainOverlay />
       <TerminalOverlay />
 
       <main id="main">
-        <Hero isReady={preloaderDone} />
+        <Hero />
         <About />
         <Projects />
         <Experience />
