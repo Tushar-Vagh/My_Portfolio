@@ -263,7 +263,7 @@ export function Hero({ isReady = true }) {
             </button>
 
             <a
-              href="/resume.pdf"
+              href={profile.resume}
               download="Tushar_Vagh_Resume.pdf"
               data-cursor="pointer"
               data-magnetic="true"

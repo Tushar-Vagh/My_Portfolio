@@ -7,7 +7,8 @@ export const profile = {
   email: 'trvagh123@gmail.com',
   linkedin: 'https://linkedin.com/in/tushar-vagh',
   github: 'https://github.com/Tushar-Vagh',
-  photo: '/profile.png',
+  photo: `${import.meta.env.BASE_URL}profile.png`,
+  resume: `${import.meta.env.BASE_URL}resume.pdf`,
 };
 
 export const stats = [

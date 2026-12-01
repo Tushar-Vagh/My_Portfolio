@@ -299,7 +299,7 @@ export function TerminalOverlay() {
     if (lower === 'resume') {
       appendEntry({ kind: 'resume' });
       const link = document.createElement('a');
-      link.href = '/resume.pdf';
+      link.href = profile.resume;
       link.download = 'Tushar_Vagh_Resume.pdf';
       document.body.appendChild(link);
       link.click();
@@ -665,7 +665,7 @@ export function TerminalOverlay() {
           <p className="text-[#9BA1AE]">
             Downloading resume —{' '}
             <a
-              href="/resume.pdf"
+              href={profile.resume}
               download="Tushar_Vagh_Resume.pdf"
               className="text-accent underline"
             >
